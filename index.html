@@ -271,6 +271,76 @@ body{background:linear-gradient(180deg,#e8f2ed 0,#f5f8f6 250px,#f2f7f4 100%);col
 }
 @media(max-width:360px){.stat{padding:9px 6px}.stat .num{font-size:12px}.stat .muted{font-size:9px}}
 </style>
+<style id="rakah-dashboard-final-design">
+:root{--bg:#f1f7f4;--surface:#fff;--text:#153b32;--muted:#71867e;--primary:#087b64;--primary-dark:#075b4b;--border:#dce9e3;--soft:#e8f4ed;--shadow:0 8px 24px rgba(17,66,50,.07)}
+html,body{background:var(--bg);color:var(--text)}
+.wrap{max-width:1120px;padding:18px 22px 112px}
+.top{border:1px solid var(--border);border-radius:22px;background:#ffffffed;box-shadow:0 8px 24px #174d3d0b;padding:12px 16px;margin-bottom:17px;backdrop-filter:blur(12px)}
+.logo{border-radius:17px;background:linear-gradient(145deg,#13a080,#075b4b);box-shadow:0 7px 18px #087b6425}
+#app>.head.card{padding:22px 24px;margin-bottom:15px;border-radius:25px;background:linear-gradient(115deg,#fff,#eef7f2);border:1px solid #d9e9e0;box-shadow:var(--shadow);align-items:center}
+#app>.head.card .title{font-size:25px;color:#153b32}
+#app>.head.card .muted{color:#71867e}
+#app>.head.card>span{width:56px;height:56px;display:grid;place-items:center;border-radius:18px;background:#e6f3ec;border:1px solid #d5e8dc;font-size:28px}
+.stats{gap:12px;margin-bottom:15px}
+.stat{min-height:112px;padding:17px;border-radius:21px;background:linear-gradient(145deg,#fff,#fbfdfc);border:1px solid var(--border);box-shadow:var(--shadow);align-items:center}
+.stat .muted{font-size:13px;color:#71867e;font-weight:700}
+.stat .num{font-size:clamp(18px,2.4vw,27px);color:#153b32;margin-top:8px}
+.stat>span{width:45px;height:45px;border-radius:15px;background:#e8f4ed;border:1px solid #d8e9df;color:#087b64;font-size:22px}
+.dashboard-shortcuts{margin-top:0;padding:22px 23px 24px;border-radius:26px;background:linear-gradient(145deg,#fff,#fbfdfc);border:1px solid var(--border);box-shadow:var(--shadow)}
+.dashboard-head{align-items:center;gap:15px}
+.dashboard-head .title{font-size:23px;color:#153b32}
+.dashboard-head .muted{font-size:13px;color:#71867e;margin-top:5px}
+.dashboard-head-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dash-date{font-size:12px;color:#71867e}
+.refresh-dashboard{min-height:42px;padding:9px 14px;border-radius:14px;background:#eaf4ee;color:#17634f;border:1px solid #d5e8dc;box-shadow:none}
+.shortcut-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:19px}
+.shortcut{min-height:104px;padding:17px;border-radius:19px;background:#f9fcfa;border:1px solid #dfebe4;box-shadow:0 4px 13px #174d3d06;align-content:center;gap:8px}
+.shortcut>span{width:44px;height:44px;border-radius:14px;background:#e8f4ed;border:1px solid #d8e9df;color:#087b64;font-size:25px}
+.shortcut b{font-size:15px;color:#153b32}
+.shortcut small{font-size:12px;color:#71867e}
+.shortcut.primary-shortcut{grid-column:1/-1;min-height:112px;padding:20px 22px;background:linear-gradient(110deg,#087b64,#075b4b);border:1px solid #08745e;border-radius:22px;box-shadow:0 10px 23px #087b6422}
+.shortcut.primary-shortcut>span{width:54px;height:54px;border-radius:17px;background:#ffffff20;border:1px solid #ffffff35;color:#fff;font-size:31px}
+.shortcut.primary-shortcut b{font-size:19px;color:#fff}
+.shortcut.primary-shortcut small{font-size:13px;color:#d6eee5}
+.card:not(.head):not(.dashboard-shortcuts){border-radius:22px;border-color:var(--border);box-shadow:var(--shadow)}
+.bottom-nav{background:#ffffffed;border-top:1px solid var(--border);box-shadow:0 -8px 25px #173b3010;backdrop-filter:blur(16px)}
+.nav-item{color:#81938b}.nav-item.active{color:#087b64}
+.nav-add>span{background:linear-gradient(145deg,#0b9678,#07614f);box-shadow:0 5px 13px #087b6430}
+@media(max-width:700px){
+ .wrap{padding:10px 13px 104px}
+ .top{padding:10px 12px;margin-bottom:13px;border-radius:18px}
+ .logo{width:44px;height:44px;flex-basis:44px;border-radius:14px}
+ .top .title{font-size:17px}.top .muted{font-size:11px}
+ #app>.head.card{padding:17px 16px;margin-bottom:12px;border-radius:21px}
+ #app>.head.card .title{font-size:21px}
+ #app>.head.card .muted{font-size:12px}
+ #app>.head.card>span{width:47px;height:47px;border-radius:15px;font-size:24px}
+ .stats{gap:7px;margin-bottom:12px}
+ .stat{min-height:108px;padding:11px 8px;border-radius:16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:5px}
+ .stat .muted{font-size:10px;line-height:1.35}
+ .stat .num{font-size:clamp(13px,3.8vw,18px);line-height:1.25;margin-top:4px}
+ .stat>span{width:33px;height:33px;border-radius:10px;font-size:16px}
+ .dashboard-shortcuts{padding:16px 13px 17px;border-radius:21px}
+ .dashboard-head{align-items:flex-start;flex-direction:column;gap:9px}
+ .dashboard-head .title{font-size:19px}
+ .dashboard-head .muted{font-size:12px}
+ .dashboard-head-actions{width:100%;justify-content:space-between}
+ .dash-date{font-size:10px}
+ .refresh-dashboard{min-height:37px;padding:7px 10px;font-size:12px}
+ .shortcut-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px}
+ .shortcut{min-height:94px;padding:12px 11px;border-radius:16px;gap:7px}
+ .shortcut>span{width:38px;height:38px;border-radius:12px;font-size:21px}
+ .shortcut b{font-size:13px}
+ .shortcut small{font-size:10px;line-height:1.35}
+ .shortcut.primary-shortcut{grid-column:1/-1;min-height:91px;padding:14px 15px;grid-template-columns:47px 1fr}
+ .shortcut.primary-shortcut>span{width:46px;height:46px}
+ .shortcut.primary-shortcut b{font-size:16px}
+ .shortcut.primary-shortcut small{font-size:12px}
+ .bottom-nav{padding:7px 5px max(9px,env(safe-area-inset-bottom))}
+ .nav-item small{font-size:10px}
+}
+@media(max-width:360px){.stat{padding:9px 6px}.stat .num{font-size:12px}.stat .muted{font-size:9px}}
+</style>
 </head><body>
 <style id="introScreenStyles">
 #introScreen{position:fixed;inset:0;z-index:99999;background:#061d1a;display:flex;align-items:center;justify-content:center;overflow:hidden;opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
