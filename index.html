@@ -341,6 +341,32 @@ html,body{background:var(--bg);color:var(--text)}
 }
 @media(max-width:360px){.stat{padding:9px 6px}.stat .num{font-size:12px}.stat .muted{font-size:9px}}
 </style>
+<style id="rakah-glass-login">
+/* Premium glass login */
+body:has(#loginView:not(.hidden)){background:#061d20!important;background-image:radial-gradient(ellipse at 50% 0%,#15534c 0%,#092b2b 48%,#06191d 100%)!important}
+body:has(#loginView:not(.hidden)) .wrap{max-width:100%;min-height:100vh;padding:22px 16px 40px;display:flex;align-items:center;justify-content:center}
+#loginView.login{max-width:590px;width:100%;margin:0 auto 20px;border:1px solid rgba(255,255,255,.35)!important;border-radius:32px!important;clip-path:none!important;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.19),rgba(255,255,255,.055))!important;box-shadow:0 28px 90px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.35);backdrop-filter:blur(24px) saturate(145%);-webkit-backdrop-filter:blur(24px) saturate(145%);color:#fff}
+#loginView.login:before{inset:0!important;height:100%!important;background-image:linear-gradient(180deg,rgba(3,28,34,.24),rgba(3,31,30,.48) 45%,rgba(3,27,25,.75)),url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1500&q=90")!important;background-position:center,center!important;background-size:cover!important;opacity:.96}
+#loginView.login:after{top:36%;height:28%;border-color:rgba(255,255,255,.13);box-shadow:0 0 0 24px rgba(255,255,255,.025),0 0 0 48px rgba(255,255,255,.018)}
+#loginView .login-brand{padding:35px 24px 22px!important;color:white!important}
+#loginView .login-emblem{background:linear-gradient(145deg,rgba(7,168,126,.9),rgba(0,74,61,.85))!important;border:1px solid rgba(255,255,255,.38);box-shadow:0 12px 32px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.3)}
+#loginView .login-brand .title{color:#fff!important;text-shadow:0 2px 16px #001b1bd9!important}
+#loginView .login-subtitle,#loginView .login-arena-name{color:#f4fffb!important;text-shadow:0 2px 12px #001b1bd9!important}
+#loginView .login-heading{color:#fff!important;padding-top:18px!important;text-shadow:0 2px 14px #001b1b99}
+#loginView .login-user-icon{color:#fff;background:linear-gradient(145deg,rgba(9,164,124,.8),rgba(0,62,56,.72));border:1px solid rgba(255,255,255,.45);box-shadow:0 8px 25px #001b1b55,inset 0 1px 0 #ffffff55}
+#loginView>p{color:#e7f5f0!important;text-shadow:0 1px 10px #001b1b99}
+#loginView form{margin:0 22px 18px!important;padding:17px 20px 21px!important;border:1px solid rgba(255,255,255,.38)!important;border-radius:25px!important;background:linear-gradient(145deg,rgba(255,255,255,.20),rgba(255,255,255,.09))!important;box-shadow:0 14px 38px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.28)!important;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%)}
+#loginView .field label{color:#f4fffb!important;text-shadow:0 1px 8px #001b1b99}
+#loginView .field label span[lang="en"]{color:#d0e7df!important}
+#loginView .field input{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.48)!important;border-radius:17px!important;color:#fff!important;box-shadow:inset 0 1px 8px rgba(0,0,0,.08)}
+#loginView .field input::placeholder{color:rgba(245,255,251,.72)}
+#loginView .field input:focus{border-color:#7ef3ce!important;box-shadow:0 0 0 3px rgba(67,235,181,.16)!important}
+#loginView #loginBtn{background:linear-gradient(110deg,#0dbb8a,#00634f)!important;border:1px solid rgba(255,255,255,.42);box-shadow:0 10px 30px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.3)!important}
+#loginView .login-footer{color:#f0fff8!important;text-shadow:0 1px 10px #001b1b99}
+#loginView .login-footer .footer-ball:before,#loginView .login-footer .footer-ball:after{background:rgba(255,255,255,.35)!important}
+@media(max-width:480px){body:has(#loginView:not(.hidden)) .wrap{padding:12px 10px 24px;align-items:center}#loginView.login{border-radius:26px!important}#loginView .login-brand{padding:25px 16px 18px!important}#loginView form{margin:0 12px 14px!important;padding:12px 14px 17px!important}#loginView .field input{min-height:56px}#loginView .login-footer{padding-bottom:18px}}
+@media(prefers-reduced-transparency:reduce){#loginView.login,#loginView form{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,40,38,.94)!important}}
+</style>
 </head><body>
 <style id="introScreenStyles">
 #introScreen{position:fixed;inset:0;z-index:99999;background:#061d1a;display:flex;align-items:center;justify-content:center;overflow:hidden;opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
