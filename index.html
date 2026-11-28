@@ -367,6 +367,27 @@ body:has(#loginView:not(.hidden)) .wrap{max-width:100%;min-height:100vh;padding:
 @media(max-width:480px){body:has(#loginView:not(.hidden)) .wrap{padding:12px 10px 24px;align-items:center}#loginView.login{border-radius:26px!important}#loginView .login-brand{padding:25px 16px 18px!important}#loginView form{margin:0 12px 14px!important;padding:12px 14px 17px!important}#loginView .field input{min-height:56px}#loginView .login-footer{padding-bottom:18px}}
 @media(prefers-reduced-transparency:reduce){#loginView.login,#loginView form{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,40,38,.94)!important}}
 </style>
+<style id="rakah-glass-login-layout-fix">
+body:has(#loginView:not(.hidden)) .wrap{width:100%!important;max-width:760px!important;margin:0 auto!important;padding:18px 16px 28px!important;display:block!important}
+body:has(#loginView:not(.hidden)) .top{display:none!important}
+#loginView.login{width:100%!important;max-width:720px!important;margin:0 auto!important;border-radius:30px!important}
+#loginView .login-brand{padding:30px 24px 24px!important}
+#loginView .login-emblem{width:82px;height:82px;margin-bottom:13px!important}
+#loginView .login-brand .title{font-size:clamp(25px,4.5vw,34px)!important}
+#loginView .login-subtitle{font-size:clamp(14px,2.5vw,17px)!important}
+#loginView .login-heading{padding-top:16px!important}
+#loginView form{margin:0 22px 18px!important}
+@media(max-width:600px){
+ body:has(#loginView:not(.hidden)) .wrap{padding:10px 10px 20px!important}
+ #loginView.login{border-radius:24px!important}
+ #loginView .login-brand{padding:23px 16px 18px!important}
+ #loginView .login-emblem{width:70px;height:70px;font-size:40px!important}
+ #loginView .login-heading{padding:13px 18px 0!important}
+ #loginView>p{margin:6px 0 14px!important}
+ #loginView form{margin:0 12px 14px!important;padding:12px 14px 17px!important}
+ #loginView .login-footer{padding-bottom:16px!important}
+}
+</style>
 </head><body>
 <style id="introScreenStyles">
 #introScreen{position:fixed;inset:0;z-index:99999;background:#061d1a;display:flex;align-items:center;justify-content:center;overflow:hidden;opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
